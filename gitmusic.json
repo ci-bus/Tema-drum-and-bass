@@ -2,5 +2,16 @@
     "version": 1,
     "title": "Tema-drum-and-bass",
     "owner": "ci-bus",
-    "tracks": []
+    "tracks": [
+        {
+            "id": "9eefa006be96",
+            "name": "cw_174_Thin",
+            "file": "tracks/cw-174-thin-c8b7a3.wav",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "addedBy": "ci-bus",
+            "updatedAt": "2026-12-28T22:00:48+00:00"
+        }
+    ]
 }
