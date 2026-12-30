@@ -5,7 +5,7 @@
     "tracks": [
         {
             "id": "9eefa006be96",
-            "name": "cw_174_Thin",
+            "name": "Pista 1",
             "volume": 1,
             "pan": -1,
             "muted": false,
@@ -22,7 +22,7 @@
         },
         {
             "id": "eb2c1d863a3e",
-            "name": "cw_174_Warp6",
+            "name": "Pista 2",
             "volume": 1,
             "pan": 1,
             "muted": false,
