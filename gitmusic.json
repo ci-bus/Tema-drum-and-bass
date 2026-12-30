@@ -16,7 +16,7 @@
                     "start": 0,
                     "trimStart": 0,
                     "trimEnd": 2.7586,
-                    "length": 5.5172
+                    "length": 11.0345
                 }
             ]
         },
@@ -33,15 +33,31 @@
                     "start": 0,
                     "trimStart": 0,
                     "trimEnd": 1.3793,
-                    "length": 2.7586
+                    "length": 1.3793
                 },
                 {
-                    "id": "59f23257337b",
+                    "id": "988c968c4f76",
                     "file": "tracks/cw-174-warp6-e3636b.wav",
-                    "start": 2.7586,
-                    "trimStart": 0.6897,
+                    "start": 1.3793,
+                    "trimStart": 2.069,
+                    "trimEnd": 2.7586,
+                    "length": 4.1379
+                },
+                {
+                    "id": "ef70b6fa9074",
+                    "file": "tracks/cw-174-warp6-e3636b.wav",
+                    "start": 5.5172,
+                    "trimStart": 0,
                     "trimEnd": 1.3793,
-                    "length": 2.7586
+                    "length": 1.3793
+                },
+                {
+                    "id": "0b36737e6b48",
+                    "file": "tracks/cw-174-warp6-e3636b.wav",
+                    "start": 6.8965,
+                    "trimStart": 2.069,
+                    "trimEnd": 2.7586,
+                    "length": 4.1379
                 }
             ]
         },
@@ -124,6 +140,79 @@
                     "trimStart": 1.3793,
                     "trimEnd": 2.7586,
                     "length": 1.3793
+                },
+                {
+                    "id": "798ac7f298cd",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 5.8621,
+                    "trimStart": 0.3448,
+                    "trimEnd": 0.6896,
+                    "length": 0.3448
+                },
+                {
+                    "id": "ffde3bee82dd",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 6.5517,
+                    "trimStart": 1.0344,
+                    "trimEnd": 1.3792,
+                    "length": 0.3448
+                },
+                {
+                    "id": "9c5135d1ae2c",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 7.2414,
+                    "trimStart": 0.3448,
+                    "trimEnd": 0.6896,
+                    "length": 0.3448
+                },
+                {
+                    "id": "386f0900004b",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 7.931,
+                    "trimStart": 1.0345,
+                    "trimEnd": 1.3792,
+                    "length": 0.3447
+                },
+                {
+                    "id": "784c77d596cb",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 8.6207,
+                    "trimStart": 0.3448,
+                    "trimEnd": 0.6896,
+                    "length": 0.3448
+                },
+                {
+                    "id": "1e06cc57f6e3",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 9.3103,
+                    "trimStart": 1.0345,
+                    "trimEnd": 1.3792,
+                    "length": 0.3447
+                },
+                {
+                    "id": "daeb69b6d603",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 9.655,
+                    "trimStart": 1.3793,
+                    "trimEnd": 2.7586,
+                    "length": 1.3793
+                }
+            ]
+        },
+        {
+            "id": "f07377369071",
+            "name": "Pista 5",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": [
+                {
+                    "id": "c73f770cc458",
+                    "file": "tracks/cw-160-utter1-fe7384.wav",
+                    "start": 0,
+                    "trimStart": 0,
+                    "trimEnd": 3,
+                    "length": 3
                 }
             ]
         }
