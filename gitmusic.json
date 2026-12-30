@@ -77,6 +77,38 @@
             "pan": 0,
             "muted": false,
             "clips": []
+        },
+        {
+            "id": "02f031c956b5",
+            "name": "Pista 6",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": []
+        },
+        {
+            "id": "ef275f7920ea",
+            "name": "Pista 7",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": []
+        },
+        {
+            "id": "c16ee4add54e",
+            "name": "Pista 8",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": []
+        },
+        {
+            "id": "733cc15cfefb",
+            "name": "Pista 9",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": []
         }
     ],
     "genre": "drum-and-bass",
