@@ -39,11 +39,44 @@
                     "id": "59f23257337b",
                     "file": "tracks/cw-174-warp6-e3636b.wav",
                     "start": 2.7586,
-                    "trimStart": 0,
+                    "trimStart": 0.6897,
                     "trimEnd": 1.3793,
                     "length": 1.3793
                 }
             ]
+        },
+        {
+            "id": "b35639760301",
+            "name": "Pista 3",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": [
+                {
+                    "id": "4b7d1b6d2ef7",
+                    "file": "tracks/cw-174-warp3-e4f957.wav",
+                    "start": 4.1379,
+                    "trimStart": 0,
+                    "trimEnd": 2.7586,
+                    "length": 2.7586
+                }
+            ]
+        },
+        {
+            "id": "683e8ff928b7",
+            "name": "Pista 4",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": []
+        },
+        {
+            "id": "494d668eab8a",
+            "name": "Pista 5",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": []
         }
     ],
     "genre": "drum-and-bass",
