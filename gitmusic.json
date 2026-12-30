@@ -215,6 +215,23 @@
                     "length": 2.069
                 }
             ]
+        },
+        {
+            "id": "effc7799848f",
+            "name": "Grabación 2",
+            "volume": 1.5,
+            "pan": 0,
+            "muted": false,
+            "clips": [
+                {
+                    "id": "97c0deb5bc98",
+                    "file": "tracks/grabacion-20261230192714-ffffa8.wav",
+                    "start": 5.5172,
+                    "trimStart": 9.3103,
+                    "trimEnd": 13.4483,
+                    "length": 4.138
+                }
+            ]
         }
     ],
     "genre": "drum-and-bass",
