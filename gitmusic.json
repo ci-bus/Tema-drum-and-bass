@@ -1,27 +1,49 @@
 {
-    "version": 1,
+    "version": 2,
     "title": "Tema-drum-and-bass",
     "owner": "ci-bus",
     "tracks": [
         {
             "id": "9eefa006be96",
             "name": "cw_174_Thin",
-            "file": "tracks/cw-174-thin-c8b7a3.wav",
             "volume": 1,
             "pan": -1,
             "muted": false,
-            "addedBy": "ci-bus",
-            "updatedAt": "2026-12-28T22:02:16+00:00"
+            "clips": [
+                {
+                    "id": "c88d0c52363",
+                    "file": "tracks/cw-174-thin-c8b7a3.wav",
+                    "start": 0,
+                    "trimStart": 0,
+                    "trimEnd": 2.7586,
+                    "length": 5.5172
+                }
+            ]
         },
         {
             "id": "eb2c1d863a3e",
             "name": "cw_174_Warp6",
-            "file": "tracks/cw-174-warp6-e3636b.wav",
             "volume": 1,
             "pan": 1,
             "muted": false,
-            "addedBy": "ci-bus",
-            "updatedAt": "2026-12-28T22:02:16+00:00"
+            "clips": [
+                {
+                    "id": "c04a2c7fdeb",
+                    "file": "tracks/cw-174-warp6-e3636b.wav",
+                    "start": 0,
+                    "trimStart": 0,
+                    "trimEnd": 1.3793,
+                    "length": 1.3793
+                },
+                {
+                    "id": "59f23257337b",
+                    "file": "tracks/cw-174-warp6-e3636b.wav",
+                    "start": 2.7586,
+                    "trimStart": 0,
+                    "trimEnd": 1.3793,
+                    "length": 1.3793
+                }
+            ]
         }
     ],
     "genre": "drum-and-bass",
