@@ -109,6 +109,14 @@
             "pan": 0,
             "muted": false,
             "clips": []
+        },
+        {
+            "id": "e425a5e70cbb",
+            "name": "Pista 10",
+            "volume": 1,
+            "pan": 0,
+            "muted": false,
+            "clips": []
         }
     ],
     "genre": "drum-and-bass",
