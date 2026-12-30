@@ -24,7 +24,7 @@
             "id": "eb2c1d863a3e",
             "name": "Pista 2",
             "volume": 1,
-            "pan": 1,
+            "pan": 0.54,
             "muted": false,
             "clips": [
                 {
@@ -33,7 +33,7 @@
                     "start": 0,
                     "trimStart": 0,
                     "trimEnd": 1.3793,
-                    "length": 1.3793
+                    "length": 2.7586
                 },
                 {
                     "id": "59f23257337b",
@@ -41,7 +41,7 @@
                     "start": 2.7586,
                     "trimStart": 0.6897,
                     "trimEnd": 1.3793,
-                    "length": 1.3793
+                    "length": 2.7586
                 }
             ]
         },
@@ -55,7 +55,7 @@
                 {
                     "id": "64d3ad3eb3d7",
                     "file": "tracks/grabacion-20261230142323-87f18d.wav",
-                    "start": 1.8932,
+                    "start": 4.4828,
                     "trimStart": 0.3448,
                     "trimEnd": 1.3116,
                     "length": 0.9668
@@ -66,19 +66,59 @@
             "id": "604d59cacf00",
             "name": "Pista 4",
             "volume": 1,
-            "pan": 1,
+            "pan": -0.41,
             "muted": false,
             "clips": [
                 {
-                    "id": "0ed689455df5",
+                    "id": "372139998ec0",
                     "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
-                    "start": 1.3793,
-                    "trimStart": 0,
-                    "trimEnd": 1.3793,
-                    "length": 1.3793
+                    "start": 0.3448,
+                    "trimStart": 0.3448,
+                    "trimEnd": 0.6897,
+                    "length": 0.3449
                 },
                 {
-                    "id": "372139998ec0",
+                    "id": "6ccc0fa4b6dc",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 1.0345,
+                    "trimStart": 1.0344,
+                    "trimEnd": 1.3792,
+                    "length": 0.3448
+                },
+                {
+                    "id": "651edb66c328",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 1.7241,
+                    "trimStart": 0.3448,
+                    "trimEnd": 0.6897,
+                    "length": 0.3449
+                },
+                {
+                    "id": "c825f36f72c6",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 2.4138,
+                    "trimStart": 1.0344,
+                    "trimEnd": 1.3792,
+                    "length": 0.3448
+                },
+                {
+                    "id": "80379d2780eb",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 3.1034,
+                    "trimStart": 0.3448,
+                    "trimEnd": 0.6897,
+                    "length": 0.3449
+                },
+                {
+                    "id": "51dca7161149",
+                    "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
+                    "start": 3.7931,
+                    "trimStart": 1.0344,
+                    "trimEnd": 1.3792,
+                    "length": 0.3448
+                },
+                {
+                    "id": "e0f9237fb54f",
                     "file": "tracks/cw-165-company-174bpm-63f5c8.wav",
                     "start": 4.1379,
                     "trimStart": 1.3793,
