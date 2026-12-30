@@ -6,7 +6,7 @@
         {
             "id": "9eefa006be96",
             "name": "Pista 1",
-            "volume": 1,
+            "volume": 0.7,
             "pan": -1,
             "muted": false,
             "clips": [
@@ -23,7 +23,7 @@
         {
             "id": "eb2c1d863a3e",
             "name": "Pista 2",
-            "volume": 0.85,
+            "volume": 0.6,
             "pan": 0.54,
             "muted": false,
             "clips": [
@@ -202,7 +202,7 @@
         {
             "id": "f07377369071",
             "name": "Pista 5",
-            "volume": 1.32,
+            "volume": 1,
             "pan": 0,
             "muted": false,
             "clips": [
@@ -230,6 +230,103 @@
                     "trimStart": 9.3103,
                     "trimEnd": 13.1034,
                     "length": 3.7931
+                }
+            ]
+        },
+        {
+            "id": "c7c93a8446e5",
+            "name": "Pista 7",
+            "volume": 1.5,
+            "pan": 0,
+            "muted": false,
+            "clips": [
+                {
+                    "id": "c370d39e5ec8",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 0,
+                    "trimStart": 0,
+                    "trimEnd": 1.0345,
+                    "length": 1.0345
+                },
+                {
+                    "id": "e8ee19f7f2dd",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 1.0345,
+                    "trimStart": 0.3451,
+                    "trimEnd": 0.6899,
+                    "length": 0.3448
+                },
+                {
+                    "id": "eb330f6a5cfe",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 1.3793,
+                    "trimStart": 0,
+                    "trimEnd": 0.5242,
+                    "length": 0.5242
+                },
+                {
+                    "id": "24c178546bfc",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 1.9035,
+                    "trimStart": 0,
+                    "trimEnd": 0.5093,
+                    "length": 0.5093
+                },
+                {
+                    "id": "c5290bf15f59",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 2.4128,
+                    "trimStart": 0.3451,
+                    "trimEnd": 0.6899,
+                    "length": 0.3448
+                },
+                {
+                    "id": "6718d1209aec",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 2.7576,
+                    "trimStart": 0,
+                    "trimEnd": 0.5242,
+                    "length": 0.5242
+                },
+                {
+                    "id": "7d022e571157",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 3.2818,
+                    "trimStart": 0,
+                    "trimEnd": 0.1645,
+                    "length": 0.5093
+                },
+                {
+                    "id": "f6fe8ea60473",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 3.7911,
+                    "trimStart": 0.3451,
+                    "trimEnd": 0.6899,
+                    "length": 0.3448
+                },
+                {
+                    "id": "a747df7f4da1",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 4.1379,
+                    "trimStart": 0,
+                    "trimEnd": 1.3793,
+                    "length": 1.3793
+                },
+                {
+                    "id": "b60259f26e71",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 5.5172,
+                    "trimStart": 0,
+                    "trimEnd": 0.6897,
+                    "length": 2.7587
+                },
+                {
+                    "id": "87f20559750a",
+                    "file": "tracks/cw-176-phaank-174bpm-1a5428.wav",
+                    "start": 8.2759,
+                    "trimStart": 0,
+                    "trimEnd": 2.7586,
+                    "length": 2.7586
                 }
             ]
         }
