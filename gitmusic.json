@@ -44,23 +44,6 @@
                     "length": 1.3793
                 }
             ]
-        },
-        {
-            "id": "b35639760301",
-            "name": "Pista 3",
-            "volume": 1,
-            "pan": 0,
-            "muted": false,
-            "clips": [
-                {
-                    "id": "4b7d1b6d2ef7",
-                    "file": "tracks/cw-174-warp3-e4f957.wav",
-                    "start": 4.1379,
-                    "trimStart": 0,
-                    "trimEnd": 1.3793,
-                    "length": 1.3793
-                }
-            ]
         }
     ],
     "genre": "drum-and-bass",
