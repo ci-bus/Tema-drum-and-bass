@@ -23,7 +23,7 @@
         {
             "id": "eb2c1d863a3e",
             "name": "Pista 2",
-            "volume": 1,
+            "volume": 0.85,
             "pan": 0.54,
             "muted": false,
             "clips": [
@@ -195,24 +195,24 @@
                     "start": 9.655,
                     "trimStart": 1.3793,
                     "trimEnd": 2.7586,
-                    "length": 1.3793
+                    "length": 1.3795
                 }
             ]
         },
         {
             "id": "f07377369071",
             "name": "Pista 5",
-            "volume": 1,
+            "volume": 1.32,
             "pan": 0,
             "muted": false,
             "clips": [
                 {
                     "id": "c73f770cc458",
-                    "file": "tracks/cw-160-utter1-fe7384.wav",
-                    "start": 0,
+                    "file": "tracks/cw-160-utter1-174bpm-02f7d2.wav",
+                    "start": 8.9655,
                     "trimStart": 0,
-                    "trimEnd": 3,
-                    "length": 3
+                    "trimEnd": 0.6896,
+                    "length": 2.069
                 }
             ]
         }
